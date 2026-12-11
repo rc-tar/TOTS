@@ -1,0 +1,61 @@
+{
+  "runtime_version": "0.3.71",
+  "distribution_revision": 6,
+  "status": "release candidate",
+  "python": {
+    "implementation": "CPython",
+    "version": "3.12.10",
+    "platform": "Windows AMD64",
+    "pip": "25.0.1",
+    "observed_capture": "environment/observed-environment.json"
+  },
+  "model": {
+    "tag": "qwen2.5:7b-instruct-q4_K_M",
+    "digest": null,
+    "ollama_version": null,
+    "note": "Exact values must be taken from verified experiment run metadata; not present in supplied archives."
+  },
+  "artifact_lock": {
+    "target": "CPython 3.12.10 Windows AMD64",
+    "provenance": "newly downloaded candidate wheels; not original installation artifacts",
+    "profiles": {
+      "native": {
+        "artifacts": 74,
+        "manifest": "environment/locks/native/wheelhouse.json",
+        "lock": "environment/locks/native/requirements-hashed.txt"
+      },
+      "environment": {
+        "artifacts": 79,
+        "manifest": "environment/locks/environment/wheelhouse.json",
+        "lock": "environment/locks/environment/requirements-hashed.txt"
+      }
+    }
+  },
+  "runtime_manifest": "RUNTIME-SHA256.txt",
+  "release_manifest": "RELEASE-SHA256.txt",
+  "validation": {
+    "windows_clean_install": {
+      "revision_5_native": "passed",
+      "evidence": "environment/windows-native-validation-rev5.json",
+      "revision_6_native": "pending",
+      "revision_6_environment": "pending"
+    },
+    "live_inference": "pending",
+    "licensing": "pending owner review",
+    "offline_regression": {
+      "revision_5": {
+        "total": 238,
+        "passed": 236,
+        "skipped": 2,
+        "platform": "Linux build environment"
+      },
+      "revision_6": {
+        "total": 240,
+        "passed": 238,
+        "skipped": 2,
+        "failed": 0,
+        "platform": "Linux build environment"
+      }
+    }
+  }
+}

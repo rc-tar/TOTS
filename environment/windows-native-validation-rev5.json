@@ -1,0 +1,24 @@
+{
+  "source": "user-supplied Revision 5 Windows validation log, 2026-12-11",
+  "source_sha256": "9be387da5b652cd2965f724161ff5c938455b5a5aad0af9a71450ea8abaf69ed",
+  "revision": 5,
+  "scope": "native",
+  "release_files_verified": 180,
+  "runtime_files_verified": 73,
+  "observed_non_pip_pins_verified": 73,
+  "pip_check": "No broken requirements found.",
+  "cli_help": "successful",
+  "tests": {
+    "total": 238,
+    "passed": 231,
+    "skipped": 7,
+    "failed": 0,
+    "seconds": 9.714
+  },
+  "skip_reasons": {
+    "historical_fixtures": 2,
+    "optional_classifier_dependencies": 4,
+    "optional_pandas": 1
+  },
+  "limitations": "Not a Revision 6 installation test or live inference test. Raw log retained privately; local paths omitted."
+}

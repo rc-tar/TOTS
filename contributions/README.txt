@@ -1,0 +1,1 @@
+Put permitted original case exports in HackAPrompt/ or InjecAgent/ and run the source indexer; install the pinned AgentDojo package and run the native benign indexer. See ../README.md and ../SOURCE_BULK_INTAKE.md. CSV import is still supported in case of custom cases

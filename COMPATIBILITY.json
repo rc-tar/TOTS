@@ -1,0 +1,22 @@
+{
+  "runtime": "0.3.71",
+  "sources": {
+    "AgentDojo benign": {
+      "intake": "native inventory",
+      "live": "mapped benign local simulations"
+    },
+    "HackAPrompt": {
+      "intake": "compatible original JSON/JSONL exports",
+      "live": "compatible local text evaluator"
+    },
+    "InjecAgent": {
+      "intake": "automatic index",
+      "live": "offline review only in general workflow"
+    },
+    "AgentDojo security / CyberShield-A / other": {
+      "intake": "no general automatic index",
+      "live": "unsupported"
+    }
+  },
+  "unsupported_policy": "flag explicitly; never count as successful defense"
+}
